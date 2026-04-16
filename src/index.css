@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #fea928;
+  --color-secondary: #ed8900;
+}
+
+.testimonials-slider .slick-dots {
+  width: 100%;
+  background-color: var(--color-gray-900) oklch(21% 0.034 264.665);
+  position: static;
+  padding-bottom: 10px;
+}
+
+.testimonials-slider .slick-dots li button:before {
+  color: #d1d5db;
+  font-size: 12px;
+  opacity: 1;
+}
+
+.testimonials-slider .slick-dots li.slick-active button:before {
+  color: var(--color-primary);
+}
+
+.dark .testimonials-slider .slick-dots li button:before {
+  color: #6b7280;
+}
+
+.dark .testimonials-slider .slick-dots li.slick-active button:before {
+  color: var(--color-primary);
+}
